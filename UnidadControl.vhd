@@ -38,8 +38,8 @@ end UnidadControl;
 architecture behavior of UnidadControl is
 	signal jump, branch : std_logic;
 begin
-	
-	
-	
+
+	 
+
 end behavior;
 
